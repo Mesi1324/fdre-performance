@@ -1,0 +1,8 @@
+{
+  "name": "TVET Performance Pro",
+  "description": "A comprehensive performance management and accreditation readiness platform for technical and vocational institutions, featuring real-time KPI tracking, PDCA workflows, and AI-powered accreditation evidence analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
